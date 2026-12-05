@@ -5,8 +5,8 @@
 # ---------------------------------------------------------------------------
 # Wi-Fi (phone hotspot works best; use the 2.4 GHz band)
 # ---------------------------------------------------------------------------
-WIFI_SSID = "YOUR_HOTSPOT_NAME"          # <-- EDIT
-WIFI_PASSWORD = "YOUR_HOTSPOT_PASSWORD"  # <-- EDIT
+WIFI_SSID = "Shayan’s Phone"       
+WIFI_PASSWORD = "ihatedebate" 
 
 # ---------------------------------------------------------------------------
 # RFID readers (RC522, direct register access, no mfrc522 library)
