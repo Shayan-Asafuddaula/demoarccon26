@@ -25,7 +25,7 @@ SPI_BAUD = 100000        # the speed your working script used. Raise it only aft
 
 READERS = {
     "RIGHT": {"cs": 17, "rst": 20},     # tested: GP17 = SDA, GP20 = RST
-    "LEFT":  {"cs": None, "rst": None}, # <-- EDIT when the left reader is wired
+    "LEFT":  {"cs": 21, "rst": 22}, # <-- GP21 = SDA, GP21 = RST
 }
 
 RX_GAIN = 0x70           # receiver gain, 0x70 = maximum (48 dB)
